@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้า Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Kanit', sans-serif;
+      background: url('Luxury background.jpg') no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    .login-container {
+      background: rgba(255, 255, 255, 0.85);
+      padding: 40px;
+      border-radius: 15px;
+      width: 350px;
+      text-align: center;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      color: #333;
+      font-weight: 600;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+
+    input[type="text"], input[type="password"] {
+      width: 100%;
+      padding: 15px;
+      font-size: 1rem;
+      border-radius: 8px;
+      border: 2px solid #ffd700;
+      margin-bottom: 20px;
+      background-color: #fff;
+      color: #333;
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+      outline: none;
+    }
+
+    input[type="text"]:focus, input[type="password"]:focus {
+      border-color: #ffbc00;
+      box-shadow: 0 0 8px rgba(255, 188, 0, 0.6);
+    }
+
+    .btn-login {
+      background-color: #ffd700;
+      color: #fff;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      width: 100%;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.3s ease;
+      margin-bottom: 20px;
+    }
+
+    .btn-login:hover {
+      background-color: #e6c300;
+      transform: translateY(-3px);
+    }
+
+    .social-buttons {
+      margin-top: 30px;
+    }
+
+    .social-buttons button {
+      width: 100%;
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      margin: 10px 0;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: 2px solid #ffd700;
+      background-color: #fff;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: left;
+    }
+
+    .social-buttons button i {
+      margin-right: 10px;
+    }
+
+    .btn-google {
+      background-color: #f5f107;
+      color: white;
+      border: 2px solid #ffc107;
+    }
+
+    .btn-facebook {
+      background-color: #1877F2;
+      color: white;
+      border: 2px solid #1877F2;
+    }
+
+    .btn-google:hover, .btn-facebook:hover {
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      transform: scale(1.03);
+    }
+
+    .btn-otp {
+      background-color: #b2b9b9;
+      color: white;
+      border: 2px solid #8f8f8f;
+    }
+
+    .btn-otp:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      transform: scale(1.05);
+    }
+
+    .forgot-password {
+      display: block;
+      margin-top: 15px;
+      font-size: 0.9rem;
+      color: #333;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .forgot-password:hover {
+      color: #ffd700;
+    }
+
+    .btn-back-home {
+      display: inline-block;
+      background-color: #8D6E63;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: background-color 0.3s, transform 0.2s;
+      margin-top: 20px;
+    }
+
+    .btn-back-home:hover {
+      background-color: #A1887F;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2><i class="fas fa-user-lock"></i> Login</h2>
+    <form>
+      <input type="text" id="username" placeholder="ชื่อผู้ใช้" required>
+      <input type="password" id="password" placeholder="รหัสผ่าน" required>
+      <button type="button" class="btn-login" onclick="location.href='/'">
+        <i class="fas fa-sign-in-alt"></i> เข้าสู่ระบบ
+      </button>
+    </form>
+    <div class="social-buttons">
+      <button class="btn-google">
+        <i class="fab fa-google"></i> เข้าสู่ระบบผ่าน Google
+      </button>
+      <button class="btn-facebook">
+        <i class="fab fa-facebook-f"></i> เข้าสู่ระบบผ่าน Facebook
+      </button>
+      <button class="btn-otp">
+        <i class="fas fa-mobile-alt"></i> เข้าสู่ระบบผ่าน OTP
+      </button>
+    </div>
+    <a href="{{ url_for('regis') }}" class="forgot-password">ลืมรหัสผ่าน?</a>
+    <a href="/" class="btn-back-home"><i class="fas fa-home"></i> กลับหน้าแรก</a>
+  </div>
+</body>
+</html>

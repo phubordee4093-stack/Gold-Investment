@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าแรก - SPU Gold</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ฟอนต์และการตั้งค่าพื้นฐาน */
+    body {
+      font-family: 'Kanit', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #F5E1C8; /* สีครีมอ่อน */
+      color: #5D4037; /* สีน้ำตาลเข้ม */
+    }
+
+    /* Header */
+    header {
+      background-color: #8D6E63;  /* สีน้ำตาลกลาง */
+      padding: 20px;
+      text-align: center;
+      font-size: 2rem;
+      color: #fff;
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.5);
+    }
+
+    header h1 {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    header h1 i {
+      color: #FFD700; /* สีทอง */
+    }
+
+    /* เมนูหลัก */
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #FFFFFF;  /* สีขาว */
+      padding: 15px 0;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+      border-radius: 0 0 15px 15px;
+    }
+
+    nav a {
+      color: #5D4037;  /* สีน้ำตาลเข้ม */
+      font-size: 1.2rem;
+      padding: 15px 20px;
+      text-decoration: none;
+      text-align: center;
+      margin: 0 15px;
+      transition: background-color 0.3s, color 0.3s, transform 0.2s;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background-color: #A1887F;  /* สีน้ำตาลอ่อน */
+      color: #fff;
+      border-radius: 5px;
+      transform: scale(1.1);
+    }
+
+    /* ส่วนของข้อมูลและฟอร์ม */
+    .container {
+      padding: 40px;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+      margin: 40px auto;
+      max-width: 1200px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #795548;  /* สีน้ำตาลเข้ม */
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: space-around;
+      align-items: stretch; /* ทำให้การ์ดทั้งหมดมีความสูงเท่ากัน */
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between; /* ให้ปุ่มอยู่ด้านล่างสุด */
+      background-color: #FFFFFF;
+      color: #6D4C41;
+      width: 250px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card i {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #A1887F;  /* สีน้ำตาลอ่อน */
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      font-size: 1.5rem;
+    }
+
+    .card p {
+      font-size: 1.1rem;
+    }
+
+    /* ปุ่ม */
+    .cta-button {
+      display: block;
+      background-color: #8D6E63;  /* สีน้ำตาลกลาง */
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: auto; /* ให้ปุ่มอยู่ด้านล่างของการ์ด */
+      font-size: 1.2rem;
+      transition: background-color 0.3s;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .cta-button:hover {
+      background-color: #A1887F;  /* สีน้ำตาลอ่อน */
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1><i class="fas fa-coins"></i> SPU Gold</h1>
+  </header>
+
+  <!-- เมนูหลัก -->
+  <nav>
+    <a href="login">เข้าสู่ระบบ</a>
+    <a href="regis">ลงทะเบียน</a>
+    <a href="pricegold">ราคาทอง</a>
+    <a href="goldcalculator">เครื่องคำนวณการซื้อทอง</a>
+    <a href="tradinggold">เทรดทอง</a> <!-- เพิ่มลิงค์เทรดทอง -->
+    <a href="aboutgold">เกี่ยวกับทอง</a>
+  </nav>
+
+  <!-- Container -->
+  <div class="container" id="calculator">
+    <h1>บริการเกี่ยวกับทอง</h1>
+    <p>เลือกบริการที่คุณต้องการเกี่ยวกับทอง</p>
+    <div class="card-container">
+      <div class="card">
+        <i class="fas fa-calculator"></i>
+        <h3>คำนวณมูลค่าการลงทุน</h3>
+        <p>คำนวณกำไรหรือขาดทุนจากการลงทุนในทองคำ</p>
+        <a href="tradinggold" class="cta-button">เริ่มคำนวณ</a>
+      </div>
+      <div class="card">
+        <i class="fas fa-chart-line"></i>
+        <h3>ติดตามราคาทอง</h3>
+        <p>ติดตามการเปลี่ยนแปลงราคาทอง</p>
+        <a href="pricegold" class="cta-button">ดูราคาทอง</a>
+      </div>
+      <div class="card">
+        <i class="fas fa-info-circle"></i>
+        <h3>ข้อมูลเกี่ยวกับทอง</h3>
+        <p>เรียนรู้เกี่ยวกับการลงทุนในทองคำและความเสี่ยง</p>
+        <a href="aboutgold" class="cta-button">เรียนรู้เพิ่มเติม</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
